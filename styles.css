@@ -1,0 +1,2123 @@
+/* ==========================================================================
+   CSS DESIGN SYSTEM: 5 DISTINCT THEMES (CYBERPUNK, NORDIC, RETRO, NEUMORPHIC, BRUTALIST)
+   ========================================================================== */
+
+/* --- Core variables reset (default to cyberpunk) --- */
+:root {
+  --transition-speed: 0.3s;
+  --transition-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --header-height: 80px;
+}
+
+/* ==========================================================================
+   THEME 1: NEON CYBERPUNK (DARK / GLASSMORPHISM)
+   ========================================================================== */
+body[data-theme="cyberpunk"] {
+  --bg: radial-gradient(ellipse at bottom, #111726 0%, #07090e 100%);
+  --body-bg-color: #07090e;
+  --card-bg: rgba(13, 20, 35, 0.65);
+  --card-border: 1px solid rgba(0, 240, 255, 0.25);
+  --text-main: #00f0ff;
+  --text-muted: #8fa0b5;
+  --text-body: #ffffff;
+  --primary: #00f0ff;
+  --primary-glow: 0 0 10px rgba(0, 240, 255, 0.6);
+  --accent: #ff007f;
+  --accent-glow: 0 0 10px rgba(255, 0, 127, 0.6);
+  --success: #39ff14;
+  --success-glow: 0 0 10px rgba(57, 255, 20, 0.5);
+  --warning: #ffb800;
+  --danger: #ff003c;
+  --radius: 4px;
+  --font-main: 'Share Tech Mono', monospace;
+  --font-title: 'Share Tech Mono', monospace;
+  --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+  --input-bg: rgba(7, 10, 18, 0.8);
+  --input-border: 1px solid rgba(0, 240, 255, 0.3);
+  --input-focus: 1px solid #ff007f;
+  --badge-bg: rgba(0, 240, 255, 0.1);
+  --select-arrow: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2300f0ff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  --calendar-icon: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2300f0ff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2' ry='2'/%3E%3Cline x1='16' y1='2' x2='16' y2='6'/%3E%3Cline x1='8' y1='2' x2='8' y2='6'/%3E%3Cline x1='3' y1='10' x2='21' y2='10'/%3E%3C/svg%3E");
+  
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   THEME 2: NORDIC LITE (LIGHT / EDITORIAL)
+   ========================================================================== */
+body[data-theme="nordic"] {
+  --bg: #f7f6f3;
+  --body-bg-color: #f7f6f3;
+  --card-bg: #ffffff;
+  --card-border: 1px solid #e0dfdb;
+  --text-main: #1c1c1c;
+  --text-muted: #8c8b87;
+  --text-body: #3c3c3b;
+  --primary: #2b3a4a;
+  --primary-glow: none;
+  --accent: #8c786a;
+  --accent-glow: none;
+  --success: #597063;
+  --warning: #cc9c7a;
+  --danger: #9c4c4c;
+  --radius: 0px;
+  --font-main: 'Inter', sans-serif;
+  --font-title: 'Playfair Display', serif;
+  --shadow: 0 1px 4px rgba(0,0,0,0.03), 0 8px 24px rgba(0,0,0,0.02);
+  --input-bg: #ffffff;
+  --input-border: 1px solid #d4d3cf;
+  --input-focus: 1px solid #1c1c1c;
+  --badge-bg: #eae9e4;
+  --select-arrow: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%232b3a4a' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  --calendar-icon: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%232b3a4a' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2' ry='2'/%3E%3Cline x1='16' y1='2' x2='16' y2='6'/%3E%3Cline x1='8' y1='2' x2='8' y2='6'/%3E%3Cline x1='3' y1='10' x2='21' y2='10'/%3E%3C/svg%3E");
+
+  color-scheme: light;
+}
+
+/* ==========================================================================
+   THEME 3: CRT TERMINAL (DARK RETRO)
+   ========================================================================== */
+body[data-theme="terminal"] {
+  --bg: #030303;
+  --body-bg-color: #030303;
+  --card-bg: rgba(5, 15, 5, 0.3);
+  --card-border: 1px dashed #33ff66;
+  --text-main: #33ff66;
+  --text-muted: #11aa44;
+  --text-body: #33ff66;
+  --primary: #33ff66;
+  --primary-glow: 0 0 5px rgba(51, 255, 102, 0.8);
+  --accent: #33ff66;
+  --accent-glow: 0 0 5px rgba(51, 255, 102, 0.8);
+  --success: #33ff66;
+  --warning: #ffcc00;
+  --danger: #ff3333;
+  --radius: 0px;
+  --font-main: 'Fira Code', 'Courier New', monospace;
+  --font-title: 'Fira Code', 'Courier New', monospace;
+  --shadow: none;
+  --input-bg: #000000;
+  --input-border: 1px solid #11aa44;
+  --input-focus: 1px solid #33ff66;
+  --badge-bg: rgba(51, 255, 102, 0.1);
+  --select-arrow: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2333ff66' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  --calendar-icon: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2333ff66' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2' ry='2'/%3E%3Cline x1='16' y1='2' x2='16' y2='6'/%3E%3Cline x1='8' y1='2' x2='8' y2='6'/%3E%3Cline x1='3' y1='10' x2='21' y2='10'/%3E%3C/svg%3E");
+
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   THEME 4: NEUMORPHIC (SOFT LIGHT TACTILE)
+   ========================================================================== */
+body[data-theme="neumorphic"] {
+  --bg: #eef2f7;
+  --body-bg-color: #eef2f7;
+  --card-bg: #eef2f7;
+  --card-border: 1px solid rgba(255, 255, 255, 0.4);
+  --text-main: #3e4e68;
+  --text-muted: #8a9bb2;
+  --text-body: #4a5a73;
+  --primary: #4d7cfe;
+  --primary-glow: none;
+  --accent: #ff6f91;
+  --success: #28c76f;
+  --warning: #ff9f43;
+  --danger: #ea5455;
+  --radius: 20px;
+  --font-main: 'Outfit', 'Inter', sans-serif;
+  --font-title: 'Outfit', 'Inter', sans-serif;
+  --shadow: 8px 8px 16px #d1d9e6, -8px -8px 16px #ffffff;
+  --input-bg: #eef2f7;
+  --input-border: 1px solid rgba(255, 255, 255, 0.6);
+  --input-focus: 1px solid rgba(77, 124, 254, 0.4);
+  --badge-bg: rgba(77, 124, 254, 0.1);
+  --select-arrow: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234d7cfe' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  --calendar-icon: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234d7cfe' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2' ry='2'/%3E%3Cline x1='16' y1='2' x2='16' y2='6'/%3E%3Cline x1='8' y1='2' x2='8' y2='6'/%3E%3Cline x1='3' y1='10' x2='21' y2='10'/%3E%3C/svg%3E");
+
+  color-scheme: light;
+}
+
+/* ==========================================================================
+   THEME 5: POP BRUTALIST (VIBRANT POP ART)
+   ========================================================================== */
+body[data-theme="brutalist"] {
+  --bg: #ffdf00; /* Vibrant Yellow background */
+  --body-bg-color: #ffdf00;
+  --card-bg: #ffffff;
+  --card-border: 3px solid #000000;
+  --text-main: #000000;
+  --text-muted: #555555;
+  --text-body: #000000;
+  --primary: #ff007a; /* Neon pink */
+  --primary-glow: none;
+  --accent: #00f0d2; /* Cyber teal */
+  --success: #00ff73; /* Neon lime */
+  --warning: #ff9b00;
+  --danger: #ff2a2a;
+  --radius: 8px;
+  --font-main: 'Lexend', sans-serif;
+  --font-title: 'Lexend', sans-serif;
+  --shadow: 6px 6px 0px #000000;
+  --input-bg: #ffffff;
+  --input-border: 3px solid #000000;
+  --input-focus: 3px solid #ff007a;
+  --badge-bg: #00f0d2;
+  --select-arrow: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23000000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  --calendar-icon: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23000000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2' ry='2'/%3E%3Cline x1='16' y1='2' x2='16' y2='6'/%3E%3Cline x1='8' y1='2' x2='8' y2='6'/%3E%3Cline x1='3' y1='10' x2='21' y2='10'/%3E%3C/svg%3E");
+
+  color-scheme: light;
+}
+
+/* ==========================================================================
+   BASE & RESET STYLES
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  background-color: var(--body-bg-color);
+  color: var(--text-body);
+  font-family: var(--font-main);
+  min-height: 100vh;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-x: hidden;
+  transition: background var(--transition-speed) var(--transition-ease),
+              background-color var(--transition-speed) var(--transition-ease),
+              color var(--transition-speed) var(--transition-ease),
+              font-family var(--transition-speed) var(--transition-ease);
+  position: relative;
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+body[data-theme="cyberpunk"] ::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.3);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 4px;
+}
+body[data-theme="cyberpunk"] ::-webkit-scrollbar-thumb,
+body[data-theme="terminal"] ::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  box-shadow: var(--primary-glow);
+}
+
+/* App Wrapper Container */
+#app-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 2;
+}
+
+/* ==========================================================================
+   HEADER & THEME SWITCHER
+   ========================================================================== */
+.app-header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--card-bg);
+  border: var(--card-border);
+  box-shadow: var(--shadow);
+  transition: all var(--transition-speed) var(--transition-ease);
+}
+
+@media(min-width: 768px) {
+  .app-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: var(--primary-glow);
+  transition: all var(--transition-speed) var(--transition-ease);
+}
+
+body[data-theme="brutalist"] .logo-icon {
+  stroke: #000;
+  stroke-width: 4;
+  filter: none;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-title {
+  font-family: var(--font-title);
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: var(--text-main);
+  text-shadow: var(--primary-glow);
+  transition: all var(--transition-speed) var(--transition-ease);
+}
+
+.logo-subtitle {
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  color: var(--text-muted);
+}
+
+/* Theme selector UI */
+.theme-switcher-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.theme-switcher-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+}
+
+.theme-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.theme-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--input-bg);
+  border: var(--input-border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font-family: var(--font-main);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s var(--transition-ease);
+}
+
+.theme-btn:hover {
+  color: var(--text-main);
+  border-color: var(--primary);
+}
+
+.theme-btn.active {
+  color: var(--text-main);
+  border-color: var(--primary);
+  box-shadow: var(--primary-glow);
+  background: var(--card-bg);
+}
+
+/* Dots inside theme buttons */
+.theme-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.cyberpunk-dot { background: #00f0ff; box-shadow: 0 0 5px #00f0ff; }
+.nordic-dot { background: #2d3e4e; }
+.terminal-dot { background: #33ff66; box-shadow: 0 0 5px #33ff66; }
+.neumorphic-dot { background: #4d7cfe; }
+.brutalist-dot { background: #ff007a; }
+
+/* Brutalist specific overrides */
+body[data-theme="brutalist"] .theme-btn {
+  border: 2px solid #000;
+  border-radius: 0;
+  box-shadow: 2px 2px 0px #000;
+}
+body[data-theme="brutalist"] .theme-btn.active {
+  background: #00f0d2;
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px #000;
+  color: #000;
+}
+body[data-theme="brutalist"] .theme-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #000;
+}
+
+/* Neumorphic specific overrides */
+body[data-theme="neumorphic"] .theme-btn {
+  box-shadow: 3px 3px 6px #d1d9e6, -3px -3px 6px #ffffff;
+  border: none;
+}
+body[data-theme="neumorphic"] .theme-btn.active {
+  box-shadow: inset 2px 2px 4px #d1d9e6, inset -2px -2px 4px #ffffff;
+  color: var(--primary);
+}
+
+/* ==========================================================================
+   APP MAIN GRID LAYOUT
+   ========================================================================== */
+.app-main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media(min-width: 1024px) {
+  .app-main {
+    grid-template-columns: 380px 1fr;
+  }
+}
+
+.left-section,
+.right-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Cards bases */
+.card {
+  background: var(--card-bg);
+  border: var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+  transition: all var(--transition-speed) var(--transition-ease);
+  position: relative;
+  overflow: visible;
+}
+
+/* Neumorphic shadow profiles */
+body[data-theme="neumorphic"] .card {
+  box-shadow: 8px 8px 16px #d1d9e6, -8px -8px 16px #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Brutalist card profiles */
+body[data-theme="brutalist"] .card {
+  border: 3px solid #000000;
+  border-radius: 0;
+  box-shadow: 6px 6px 0px #000000;
+}
+
+.section-title {
+  font-family: var(--font-title);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--text-main);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  padding-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+body[data-theme="cyberpunk"] .section-title {
+  border-bottom: 1px solid rgba(0, 240, 255, 0.2);
+}
+body[data-theme="terminal"] .section-title {
+  border-bottom: 1px dashed var(--primary);
+}
+body[data-theme="terminal"] .section-title::before {
+  content: "$ ";
+}
+body[data-theme="brutalist"] .section-title {
+  border-bottom: 3px solid #000;
+  font-weight: 900;
+}
+body[data-theme="nordic"] .section-title {
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   METRICS / STATS DASHBOARD
+   ========================================================================== */
+.stats-grid {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.stat-progress-container {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.stat-ring {
+  transform: rotate(-90deg);
+}
+
+.ring-bg {
+  fill: none;
+  stroke: rgba(0,0,0,0.05);
+  stroke-width: 6;
+}
+
+body[data-theme="cyberpunk"] .ring-bg { stroke: rgba(0, 240, 255, 0.05); }
+body[data-theme="terminal"] .ring-bg { stroke: rgba(51, 255, 102, 0.1); }
+body[data-theme="neumorphic"] .ring-bg { stroke: #d1d9e6; }
+body[data-theme="brutalist"] .ring-bg { stroke: #e0e0e0; }
+
+.ring-indicator {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 6;
+  stroke-linecap: round;
+  filter: var(--primary-glow);
+  transition: stroke-dashoffset 0.6s var(--transition-ease);
+}
+
+body[data-theme="brutalist"] .ring-indicator {
+  stroke: var(--primary);
+  stroke-width: 8;
+  filter: none;
+}
+
+.stat-percent-text {
+  position: absolute;
+  font-family: var(--font-title);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-main);
+  text-shadow: var(--primary-glow);
+}
+
+.stats-numeric {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  width: 100%;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-label {
+  font-size: 0.6rem;
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+}
+
+.stat-value {
+  font-family: var(--font-title);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.stat-item.overdue .stat-value {
+  color: var(--danger);
+}
+
+/* ==========================================================================
+   INPUTS AND CREATOR FORM
+   ========================================================================== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 10px 14px;
+  font-family: var(--font-main);
+  font-size: 0.85rem;
+  color: var(--text-body);
+  background-color: var(--input-bg);
+  border: var(--input-border);
+  border-radius: var(--radius);
+  outline: none;
+  transition: all 0.2s var(--transition-ease);
+}
+
+.form-select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: var(--select-arrow);
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 14px;
+  padding-right: 38px;
+  cursor: pointer;
+}
+
+/* Customize calendar icon for datetime-local */
+.form-input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  background-image: var(--calendar-icon);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 16px;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+.form-input[type="datetime-local"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+.form-textarea {
+  resize: vertical;
+}
+
+.form-input:focus,
+.form-select:focus {
+  border: var(--input-focus);
+  box-shadow: var(--primary-glow);
+}
+
+/* Neumorphic input styles override */
+body[data-theme="neumorphic"] .form-input,
+body[data-theme="neumorphic"] .form-select {
+  box-shadow: inset 3px 3px 6px #d1d9e6, inset -3px -3px 6px #ffffff;
+  border: 1px solid rgba(255,255,255,0.4);
+  background-color: #eef2f7;
+}
+body[data-theme="neumorphic"] .form-input:focus,
+body[data-theme="neumorphic"] .form-select:focus {
+  box-shadow: inset 1px 1px 3px #d1d9e6, inset -1px -1px 3px #ffffff, 0 0 4px rgba(77, 124, 254, 0.2);
+}
+
+/* Brutalist input styles override */
+body[data-theme="brutalist"] .form-input,
+body[data-theme="brutalist"] .form-select {
+  border: 3px solid #000;
+  border-radius: 0;
+  font-weight: 600;
+}
+body[data-theme="brutalist"] .form-input:focus,
+body[data-theme="brutalist"] .form-select:focus {
+  background-color: #fffdf0;
+  box-shadow: none;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.half-width {
+  flex: 1;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* Form Deployment button */
+.submit-btn {
+  width: 100%;
+  padding: 12px 20px;
+  background: var(--primary);
+  color: var(--body-bg-color);
+  border: none;
+  border-radius: var(--radius);
+  font-family: var(--font-main);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  box-shadow: var(--primary-glow);
+  transition: all 0.2s var(--transition-ease);
+}
+
+body[data-theme="cyberpunk"] .submit-btn,
+body[data-theme="terminal"] .submit-btn {
+  color: #000;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-icon {
+  fill: currentColor;
+}
+
+/* Neumorphic button override */
+body[data-theme="neumorphic"] .submit-btn {
+  background: #eef2f7;
+  color: var(--primary);
+  box-shadow: 4px 4px 8px #d1d9e6, -4px -4px 8px #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+body[data-theme="neumorphic"] .submit-btn:hover {
+  box-shadow: 2px 2px 4px #d1d9e6, -2px -2px 4px #ffffff;
+  transform: translateY(-1px);
+}
+body[data-theme="neumorphic"] .submit-btn:active {
+  box-shadow: inset 2px 2px 4px #d1d9e6, inset -2px -2px 4px #ffffff;
+  transform: translateY(0);
+}
+
+/* Brutalist button override */
+body[data-theme="brutalist"] .submit-btn {
+  background: var(--accent);
+  color: #000;
+  border: 3px solid #000;
+  border-radius: 0;
+  box-shadow: 4px 4px 0px #000;
+  font-weight: 900;
+}
+body[data-theme="brutalist"] .submit-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #000;
+}
+body[data-theme="brutalist"] .submit-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000;
+}
+
+/* ==========================================================================
+   CONTROL PANEL (SEARCH & FILTERS)
+   ========================================================================== */
+.control-card {
+  padding: 16px 24px;
+}
+
+.control-search {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  fill: var(--text-muted);
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 14px 10px 42px;
+  font-family: var(--font-main);
+  font-size: 0.85rem;
+  background: var(--input-bg);
+  border: var(--input-border);
+  border-radius: var(--radius);
+  color: var(--text-body);
+  outline: none;
+  transition: all 0.2s var(--transition-ease);
+}
+
+.search-input:focus {
+  border: var(--input-focus);
+  box-shadow: var(--primary-glow);
+}
+
+body[data-theme="brutalist"] .search-input {
+  border: 3px solid #000;
+  border-radius: 0;
+}
+
+body[data-theme="neumorphic"] .search-input {
+  box-shadow: inset 3px 3px 6px #d1d9e6, inset -3px -3px 6px #ffffff;
+  border: none;
+}
+
+.control-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media(min-width: 768px) {
+  .control-filters {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.filter-tabs {
+  display: flex;
+  background: var(--input-bg);
+  border: var(--input-border);
+  border-radius: var(--radius);
+  padding: 4px;
+  width: fit-content;
+}
+
+body[data-theme="neumorphic"] .filter-tabs {
+  box-shadow: inset 2px 2px 4px #d1d9e6, inset -2px -2px 4px #ffffff;
+  border: none;
+}
+body[data-theme="brutalist"] .filter-tabs {
+  border: 3px solid #000;
+  border-radius: 0;
+}
+
+.filter-tab {
+  padding: 6px 16px;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius);
+  font-family: var(--font-main);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s var(--transition-ease);
+}
+
+.filter-tab.active {
+  color: var(--text-main);
+  background: var(--card-bg);
+}
+
+body[data-theme="cyberpunk"] .filter-tab.active {
+  box-shadow: var(--primary-glow);
+}
+
+body[data-theme="neumorphic"] .filter-tab.active {
+  box-shadow: 2px 2px 4px #d1d9e6, -2px -2px 4px #ffffff;
+  color: var(--primary);
+}
+
+body[data-theme="brutalist"] .filter-tab.active {
+  background: var(--primary);
+  color: #000;
+  font-weight: 900;
+  border-radius: 0;
+}
+
+.dropdown-filters {
+  display: flex;
+  gap: 8px;
+}
+
+.filter-dropdown {
+  padding: 6px 32px 6px 12px;
+  font-family: var(--font-main);
+  font-size: 0.75rem;
+  background-color: var(--input-bg);
+  border: var(--input-border);
+  border-radius: var(--radius);
+  color: var(--text-body);
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: var(--select-arrow);
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+}
+
+body[data-theme="brutalist"] .filter-dropdown {
+  border: 3px solid #000;
+  border-radius: 0;
+  font-weight: 600;
+}
+body[data-theme="neumorphic"] .filter-dropdown {
+  box-shadow: 3px 3px 6px #d1d9e6, -3px -3px 6px #ffffff;
+  border: none;
+  background-color: #eef2f7;
+}
+
+/* ==========================================================================
+   TASK LIST & EMPTY STATE
+   ========================================================================== */
+.tasks-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  background: var(--card-bg);
+  border: var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: all var(--transition-speed) var(--transition-ease);
+}
+
+body[data-theme="neumorphic"] .empty-state {
+  box-shadow: inset 4px 4px 8px #d1d9e6, inset -4px -4px 8px #ffffff;
+  border: 1px solid rgba(255,255,255,0.4);
+}
+body[data-theme="brutalist"] .empty-state {
+  border: 3px dashed #000;
+  border-radius: 0;
+  box-shadow: none;
+  background: #ffffff;
+}
+
+.empty-icon {
+  stroke: var(--text-muted);
+  fill: none;
+  stroke-width: 1.5;
+  margin-bottom: 16px;
+  filter: var(--primary-glow);
+}
+
+body[data-theme="cyberpunk"] .empty-icon { stroke: var(--primary); }
+body[data-theme="terminal"] .empty-icon { stroke: var(--primary); }
+body[data-theme="brutalist"] .empty-icon { stroke: #000; fill: var(--primary); stroke-width: 2.5; filter: none; }
+
+.empty-title {
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.empty-description {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  max-width: 280px;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ==========================================================================
+   TODO LIST ITEM CARD
+   ========================================================================== */
+.todo-item {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: var(--card-bg);
+  border: var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 16px;
+  transition: all 0.25s var(--transition-ease);
+  animation: slideIn 0.3s var(--transition-ease);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.todo-item:hover {
+  transform: translateY(-2px);
+}
+
+body[data-theme="brutalist"] .todo-item {
+  border: 3px solid #000000;
+  border-radius: 0;
+  box-shadow: 4px 4px 0px #000000;
+}
+body[data-theme="brutalist"] .todo-item:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #000000;
+}
+
+body[data-theme="neumorphic"] .todo-item {
+  box-shadow: 6px 6px 12px #d1d9e6, -6px -6px 12px #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+body[data-theme="neumorphic"] .todo-item:hover {
+  box-shadow: 8px 8px 16px #d1d9e6, -8px -8px 16px #ffffff;
+}
+
+/* Completed Todo Fade Out / Strike styling */
+.todo-item.completed {
+  opacity: 0.65;
+}
+body[data-theme="terminal"] .todo-item.completed {
+  opacity: 0.4;
+}
+
+/* Inner Layout */
+.todo-item-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+/* Custom Checkbox Design */
+.todo-checkbox-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.todo-checkbox-wrapper input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.checkbox-custom {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: var(--radius);
+  transition: all 0.2s var(--transition-ease);
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Checkbox Style override per Theme */
+/* Cyberpunk Checkbox */
+body[data-theme="cyberpunk"] .checkbox-custom {
+  border: 2px solid var(--primary);
+  box-shadow: var(--primary-glow);
+  background: rgba(0, 240, 255, 0.05);
+}
+body[data-theme="cyberpunk"] input:checked + .checkbox-custom {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: var(--accent-glow);
+}
+
+/* Nordic Checkbox */
+body[data-theme="nordic"] .checkbox-custom {
+  border: 1.5px solid var(--text-muted);
+  border-radius: 50%;
+  background: transparent;
+}
+body[data-theme="nordic"] input:checked + .checkbox-custom {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+/* Terminal Checkbox */
+body[data-theme="terminal"] .checkbox-custom {
+  border: 1px solid var(--primary);
+  border-radius: 0;
+  background: transparent;
+}
+body[data-theme="terminal"] .checkbox-custom::after {
+  content: " ";
+  font-family: var(--font-main);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-shadow: var(--primary-glow);
+}
+body[data-theme="terminal"] input:checked + .checkbox-custom::after {
+  content: "X";
+}
+
+/* Neumorphic Checkbox */
+body[data-theme="neumorphic"] .checkbox-custom {
+  border: 1px solid rgba(255,255,255,0.4);
+  background: #eef2f7;
+  box-shadow: inset 2px 2px 4px #d1d9e6, inset -2px -2px 4px #ffffff;
+  border-radius: 6px;
+}
+body[data-theme="neumorphic"] input:checked + .checkbox-custom {
+  box-shadow: 2px 2px 4px #d1d9e6, -2px -2px 4px #ffffff;
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+/* Brutalist Checkbox */
+body[data-theme="brutalist"] .checkbox-custom {
+  border: 3px solid #000;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: 2px 2px 0px #000;
+}
+body[data-theme="brutalist"] input:checked + .checkbox-custom {
+  background: var(--accent);
+  box-shadow: none;
+  transform: translate(2px, 2px);
+}
+body[data-theme="brutalist"] .checkbox-custom::after {
+  content: " ";
+  font-size: 1rem;
+  font-weight: 900;
+  color: #000;
+}
+body[data-theme="brutalist"] input:checked + .checkbox-custom::after {
+  content: "✓";
+}
+
+/* Standard check icon for themes that use backgrounds when checked */
+.check-icon {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  width: 14px;
+  height: 14px;
+  display: none;
+}
+
+body[data-theme="cyberpunk"] input:checked + .checkbox-custom .check-icon,
+body[data-theme="nordic"] input:checked + .checkbox-custom .check-icon,
+body[data-theme="neumorphic"] input:checked + .checkbox-custom .check-icon {
+  display: block;
+}
+
+/* Todo Content layout */
+.todo-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.todo-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.todo-title {
+  font-family: var(--font-title);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-main);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.todo-item.completed .todo-title {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+body[data-theme="nordic"] .todo-title {
+  font-weight: 600;
+}
+body[data-theme="brutalist"] .todo-title {
+  font-weight: 900;
+  font-size: 1.1rem;
+}
+
+.todo-desc {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.todo-item.completed .todo-desc {
+  opacity: 0.7;
+}
+
+/* Todo Bottom Row: Meta Info & Actions */
+.todo-item-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(0,0,0,0.03);
+  padding-top: 12px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+body[data-theme="cyberpunk"] .todo-item-bottom { border-top: 1px solid rgba(0, 240, 255, 0.1); }
+body[data-theme="terminal"] .todo-item-bottom { border-top: 1px dashed var(--primary); }
+body[data-theme="brutalist"] .todo-item-bottom { border-top: 2px solid #000; }
+
+.todo-meta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+/* Badges styling */
+.badge {
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+body[data-theme="brutalist"] .badge {
+  border: 2px solid #000;
+  border-radius: 0;
+  font-weight: 900;
+}
+body[data-theme="terminal"] .badge {
+  border: 1px solid var(--primary);
+  border-radius: 0;
+  background: transparent !important;
+}
+
+/* Categories Badges */
+.badge-category {
+  background: var(--badge-bg);
+  color: var(--text-main);
+  border: 1px solid rgba(0,0,0,0.03);
+}
+body[data-theme="cyberpunk"] .badge-category { border: 1px solid rgba(0,240,255,0.2); }
+body[data-theme="terminal"] .badge-category { border: 1px solid var(--primary); }
+
+/* Priorities Badges */
+.badge-priority {
+  font-weight: 700;
+}
+.priority-high {
+  background: rgba(255, 0, 60, 0.15);
+  color: var(--danger);
+}
+body[data-theme="brutalist"] .priority-high { background: var(--danger); color: #fff; }
+
+.priority-medium {
+  background: rgba(255, 184, 0, 0.15);
+  color: var(--warning);
+}
+body[data-theme="brutalist"] .priority-medium { background: var(--warning); color: #000; }
+
+.priority-low {
+  background: rgba(40, 199, 111, 0.15);
+  color: var(--success);
+}
+body[data-theme="brutalist"] .priority-low { background: var(--success); color: #000; }
+
+/* Subtasks status indicators */
+.badge-subtasks {
+  background: rgba(0, 0, 0, 0.03);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+body[data-theme="cyberpunk"] .badge-subtasks { background: rgba(255, 255, 255, 0.05); }
+
+/* Due date visual flags */
+.todo-due-date {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.todo-due-date.overdue-warning {
+  color: var(--danger);
+  font-weight: 700;
+  animation: pulseWarning 1.5s infinite alternate;
+}
+
+body[data-theme="terminal"] .todo-due-date.overdue-warning {
+  animation: pulseWarningTerminal 1s infinite steps(2);
+}
+
+@keyframes pulseWarning {
+  from { opacity: 0.8; }
+  to { opacity: 1; text-shadow: 0 0 5px rgba(255,0,60,0.3); }
+}
+
+@keyframes pulseWarningTerminal {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+/* Action Buttons Container */
+.todo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  color: var(--text-muted);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.2s var(--transition-ease);
+}
+
+.action-btn:hover {
+  color: var(--text-main);
+  background: rgba(0,0,0,0.03);
+}
+
+body[data-theme="cyberpunk"] .action-btn:hover {
+  background: rgba(0, 240, 255, 0.1);
+  box-shadow: var(--primary-glow);
+}
+
+body[data-theme="neumorphic"] .action-btn {
+  box-shadow: 3px 3px 6px #d1d9e6, -3px -3px 6px #ffffff;
+  border-radius: 50%;
+  padding: 6px;
+}
+body[data-theme="neumorphic"] .action-btn:active {
+  box-shadow: inset 1px 1px 2px #d1d9e6, inset -1px -1px 2px #ffffff;
+}
+
+body[data-theme="brutalist"] .action-btn {
+  border: 2px solid #000;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: 2px 2px 0px #000;
+}
+body[data-theme="brutalist"] .action-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #000;
+}
+
+.action-btn.delete-btn:hover {
+  color: var(--danger);
+}
+body[data-theme="brutalist"] .action-btn.delete-btn:hover {
+  background: var(--danger);
+  color: #fff;
+}
+
+.action-btn svg {
+  fill: currentColor;
+}
+
+/* ==========================================================================
+   MODAL DIALOG (DETAILS & SUBTASKS CHECKLIST)
+   ========================================================================== */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+.modal-backdrop.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.modal-container {
+  background: var(--card-bg);
+  border: var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 90%;
+  max-width: 550px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: all 0.3s var(--transition-ease);
+  transform: scale(1);
+}
+
+.modal-backdrop.hidden .modal-container {
+  transform: scale(0.95);
+}
+
+body[data-theme="brutalist"] .modal-container {
+  border: 3px solid #000;
+  border-radius: 0;
+  box-shadow: 8px 8px 0px #000;
+  background: #fff;
+}
+
+body[data-theme="neumorphic"] .modal-container {
+  box-shadow: 12px 12px 24px #0c1017, -12px -12px 24px #ffffff; /* soft neumorphic lift */
+}
+
+/* Modal Title bar */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.modal-header-title-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.modal-category-badge {
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  background: var(--badge-bg);
+  color: var(--text-main);
+  border-radius: 4px;
+  width: fit-content;
+  letter-spacing: 1px;
+}
+
+.modal-title {
+  font-family: var(--font-title);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.modal-close-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.modal-close-btn:hover {
+  color: var(--text-main);
+  background: rgba(0,0,0,0.05);
+}
+
+.modal-close-btn svg {
+  fill: currentColor;
+}
+
+/* Modal sections */
+.modal-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal-section-title {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+}
+
+.modal-description-text {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-body);
+  padding: 10px;
+  background: rgba(0,0,0,0.02);
+  border-radius: 4px;
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+body[data-theme="cyberpunk"] .modal-description-text {
+  background: rgba(0,0,0,0.3);
+  border-color: rgba(0, 240, 255, 0.1);
+}
+body[data-theme="terminal"] .modal-description-text {
+  border: 1px dashed var(--primary);
+  background: #000;
+}
+body[data-theme="brutalist"] .modal-description-text {
+  border: 2px solid #000;
+  border-radius: 0;
+}
+
+/* Subtasks inside modal */
+.modal-subtask-progress-bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(0,0,0,0.05);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+body[data-theme="cyberpunk"] .modal-subtask-progress-bar { background: rgba(255,255,255,0.05); }
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--primary);
+  box-shadow: var(--primary-glow);
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.modal-subtasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 180px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.modal-subtask-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 8px;
+  background: rgba(0,0,0,0.01);
+  border-radius: 4px;
+  border-left: 3px solid var(--primary);
+}
+
+body[data-theme="brutalist"] .modal-subtask-item {
+  border: 2px solid #000;
+  border-left: 6px solid var(--primary);
+  border-radius: 0;
+  background: #fff;
+}
+
+.subtask-item-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--text-body);
+}
+
+.modal-subtask-item.completed .subtask-item-left {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.subtask-delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.subtask-delete-btn:hover {
+  color: var(--danger);
+}
+
+/* Add Subtask Form */
+.add-subtask-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.subtask-input-field {
+  flex: 1;
+  padding: 8px 12px;
+}
+
+.subtask-add-btn {
+  background: var(--primary);
+  border: none;
+  border-radius: var(--radius);
+  color: var(--body-bg-color);
+  width: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+body[data-theme="cyberpunk"] .subtask-add-btn,
+body[data-theme="terminal"] .subtask-add-btn {
+  color: #000;
+}
+
+body[data-theme="brutalist"] .subtask-add-btn {
+  border: 3px solid #000;
+  border-radius: 0;
+  box-shadow: 2px 2px 0px #000;
+}
+
+/* Modal metadata grid */
+.modal-metadata-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  background: rgba(0,0,0,0.02);
+  padding: 12px;
+  border-radius: 4px;
+}
+
+body[data-theme="cyberpunk"] .modal-metadata-grid {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(0,240,255,0.05);
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.meta-label {
+  font-size: 0.6rem;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+.meta-val {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+/* Footer Button actions */
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.modal-btn {
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  font-family: var(--font-main);
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s var(--transition-ease);
+}
+
+.primary-btn {
+  background: var(--primary);
+  color: var(--body-bg-color);
+  border: none;
+}
+body[data-theme="cyberpunk"] .primary-btn,
+body[data-theme="terminal"] .primary-btn {
+  color: #000;
+}
+
+.secondary-btn {
+  background: transparent;
+  border: var(--input-border);
+  color: var(--text-body);
+}
+
+.danger-btn {
+  background: transparent;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+}
+.danger-btn:hover {
+  background: var(--danger);
+  color: #fff !important;
+}
+
+body[data-theme="brutalist"] .modal-btn {
+  border: 3px solid #000;
+  border-radius: 0;
+  box-shadow: 2px 2px 0px #000;
+}
+body[data-theme="brutalist"] .modal-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #000;
+}
+body[data-theme="brutalist"] .modal-btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #000;
+}
+
+body[data-theme="neumorphic"] .modal-btn {
+  border: none;
+  box-shadow: 3px 3px 6px #d1d9e6, -3px -3px 6px #ffffff;
+  background: #eef2f7;
+  color: var(--text-main);
+}
+body[data-theme="neumorphic"] .modal-btn:active {
+  box-shadow: inset 2px 2px 4px #d1d9e6, inset -2px -2px 4px #ffffff;
+}
+body[data-theme="neumorphic"] .primary-btn {
+  color: var(--primary);
+}
+body[data-theme="neumorphic"] .danger-btn {
+  color: var(--danger);
+}
+
+/* ==========================================================================
+   THEME-SPECIFIC OVERLAYS / SCREEN EFFECTS
+   ========================================================================== */
+
+/* Retro Terminal Phosphor Glow & Scanline overlays */
+.terminal-scanlines {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.25) 50%
+  );
+  background-size: 100% 4px;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.terminal-flicker {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(18, 16, 16, 0.1);
+  opacity: 0;
+  z-index: 9998;
+  pointer-events: none;
+  animation: flicker 0.15s infinite;
+}
+
+@keyframes flicker {
+  0% { opacity: 0.15; }
+  50% { opacity: 0.2; }
+  100% { opacity: 0.15; }
+}
+
+body[data-theme="terminal"] .terminal-scanlines,
+body[data-theme="terminal"] .terminal-flicker {
+  display: block;
+}
+
+/* Cyberpunk grid background addition */
+body[data-theme="cyberpunk"]::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: 
+    linear-gradient(rgba(0, 240, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 240, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* UTILS: Hidden elements */
+.hidden {
+  display: none !important;
+}
+
+/* Custom Select Container */
+.custom-select-container {
+  position: relative;
+  width: 100%;
+}
+
+.custom-select-trigger {
+  width: 100%;
+  padding: 10px 14px;
+  font-family: var(--font-main);
+  font-size: 0.85rem;
+  color: var(--text-body);
+  background-color: var(--input-bg);
+  border: var(--input-border);
+  border-radius: var(--radius);
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s var(--transition-ease);
+  white-space: nowrap;
+}
+
+.custom-select-trigger span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-grow: 1;
+  text-align: left;
+}
+
+.custom-select-trigger:focus,
+.custom-select-container.open .custom-select-trigger {
+  border: var(--input-focus);
+  box-shadow: var(--primary-glow);
+}
+
+.custom-select-trigger::after {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-image: var(--select-arrow);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+.custom-select-container.open .custom-select-trigger::after {
+  transform: rotate(180deg);
+}
+
+/* Custom Select Options Panel */
+.custom-select-options {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 100%;
+  background: var(--card-bg);
+  border: var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  z-index: 10;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: all 0.2s var(--transition-ease);
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.custom-select-container.open .custom-select-options {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.custom-select-option {
+  padding: 10px 14px;
+  font-family: var(--font-main);
+  font-size: 0.82rem;
+  color: var(--text-body);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.custom-select-option:hover,
+.custom-select-option.selected {
+  background: var(--badge-bg);
+  color: var(--text-main);
+}
+
+body[data-theme="cyberpunk"] .custom-select-option:hover {
+  text-shadow: var(--primary-glow);
+}
+
+body[data-theme="terminal"] .custom-select-option {
+  border-bottom: 1px dashed rgba(51, 255, 102, 0.2);
+}
+body[data-theme="terminal"] .custom-select-option:last-child {
+  border-bottom: none;
+}
+
+body[data-theme="brutalist"] .custom-select-options {
+  border: 3px solid #000;
+  box-shadow: 4px 4px 0px #000;
+  background: #fff;
+  border-radius: 0;
+}
+body[data-theme="brutalist"] .custom-select-option {
+  font-weight: 600;
+}
+body[data-theme="brutalist"] .custom-select-option:hover {
+  background: var(--primary);
+  color: #000;
+}
+
+body[data-theme="neumorphic"] .custom-select-options {
+  box-shadow: 5px 5px 10px #d1d9e6, -5px -5px 10px #ffffff;
+  border: 1px solid rgba(255,255,255,0.4);
+  background: #eef2f7;
+}
+
+/* Custom Datetime Picker Popover CSS */
+.custom-datetime-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.date-input-trigger {
+  cursor: pointer;
+  background-image: var(--calendar-icon) !important;
+  background-repeat: no-repeat !important;
+  background-position: right 14px center !important;
+  background-size: 16px !important;
+  padding-right: 38px !important;
+}
+
+.custom-datepicker-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 100%;
+  max-width: 320px;
+  background: var(--card-bg);
+  border: var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  z-index: 20;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  opacity: 1;
+  transform: scale(1);
+  transform-origin: top left;
+  transition: all 0.2s var(--transition-ease);
+  box-sizing: border-box;
+}
+
+.custom-datepicker-popover.hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.95);
+}
+
+body[data-theme="brutalist"] .custom-datepicker-popover {
+  border: 3px solid #000;
+  box-shadow: 6px 6px 0px #000;
+  background: #fff;
+  border-radius: 0;
+}
+
+body[data-theme="neumorphic"] .custom-datepicker-popover {
+  box-shadow: 8px 8px 16px #d1d9e6, -8px -8px 16px #ffffff;
+  border: 1px solid rgba(255,255,255,0.4);
+  background: #eef2f7;
+}
+
+.datepicker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.datepicker-nav-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-main);
+  font-family: var(--font-main);
+  font-weight: 700;
+  padding: 4px 8px;
+  font-size: 0.85rem;
+}
+
+#current-month-year {
+  font-family: var(--font-title);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-main);
+  text-transform: uppercase;
+}
+
+.datepicker-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.datepicker-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.datepicker-day {
+  aspect-ratio: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.75rem;
+  cursor: pointer;
+  border-radius: var(--radius);
+  transition: all 0.15s ease;
+  color: var(--text-body);
+}
+
+.datepicker-day:hover {
+  background: var(--badge-bg);
+  color: var(--text-main);
+}
+
+.datepicker-day.empty {
+  cursor: default;
+  pointer-events: none;
+}
+
+.datepicker-day.selected {
+  background: var(--primary) !important;
+  color: var(--body-bg-color) !important;
+  font-weight: 700;
+}
+body[data-theme="cyberpunk"] .datepicker-day.selected,
+body[data-theme="terminal"] .datepicker-day.selected {
+  color: #000 !important;
+  box-shadow: var(--primary-glow);
+}
+
+.datepicker-day.today {
+  border: 1px solid var(--primary);
+}
+
+.datepicker-time-section {
+  border-top: 1px solid rgba(0,0,0,0.05);
+  padding-top: 12px;
+  display: flex;
+  justify-content: center;
+}
+body[data-theme="cyberpunk"] .datepicker-time-section { border-top: 1px solid rgba(0,240,255,0.1); }
+body[data-theme="terminal"] .datepicker-time-section { border-top: 1px dashed var(--primary); }
+
+.time-input-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.time-num-input {
+  width: 50px !important;
+  padding: 6px !important;
+  text-align: center;
+}
+
+.ampm-toggle-btn {
+  padding: 6px 10px;
+  background: var(--badge-bg);
+  border: var(--input-border);
+  border-radius: var(--radius);
+  color: var(--text-body);
+  font-family: var(--font-main);
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+body[data-theme="brutalist"] .ampm-toggle-btn {
+  border: 2px solid #000;
+  border-radius: 0;
+  box-shadow: 2px 2px 0px #000;
+}
+
+.datepicker-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.datepicker-btn {
+  flex: 1;
+  padding: 6px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-family: var(--font-main);
+  background: transparent;
+  color: var(--text-body);
+  border: var(--input-border);
+}
+
+.datepicker-btn.primary-btn {
+  background: var(--primary);
+  color: var(--body-bg-color);
+  border: none;
+}
+body[data-theme="cyberpunk"] .datepicker-btn.primary-btn,
+body[data-theme="terminal"] .datepicker-btn.primary-btn {
+  color: #000;
+}
+
+body[data-theme="brutalist"] .datepicker-btn {
+  border: 2px solid #000;
+  border-radius: 0;
+  box-shadow: 2px 2px 0px #000;
+}
+body[data-theme="brutalist"] .datepicker-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #000;
+}
+body[data-theme="brutalist"] .datepicker-btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #000;
+}
